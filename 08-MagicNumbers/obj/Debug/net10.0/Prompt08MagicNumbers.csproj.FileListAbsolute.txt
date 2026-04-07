@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\bin\Debug\net10.0\Prompt08MagicNumbers.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\bin\Debug\net10.0\Prompt08MagicNumbers.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\bin\Debug\net10.0\Prompt08MagicNumbers.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\bin\Debug\net10.0\Prompt08MagicNumbers.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\bin\Debug\net10.0\Prompt08MagicNumbers.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\refint\Prompt08MagicNumbers.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\Prompt08MagicNumbers.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\08-MagicNumbers\obj\Debug\net10.0\ref\Prompt08MagicNumbers.dll

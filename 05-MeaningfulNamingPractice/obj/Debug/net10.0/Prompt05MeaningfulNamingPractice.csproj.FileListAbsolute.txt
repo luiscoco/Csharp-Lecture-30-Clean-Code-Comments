@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\bin\Debug\net10.0\Prompt05MeaningfulNamingPractice.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\bin\Debug\net10.0\Prompt05MeaningfulNamingPractice.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\bin\Debug\net10.0\Prompt05MeaningfulNamingPractice.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\bin\Debug\net10.0\Prompt05MeaningfulNamingPractice.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\bin\Debug\net10.0\Prompt05MeaningfulNamingPractice.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\refint\Prompt05MeaningfulNamingPractice.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\Prompt05MeaningfulNamingPractice.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\05-MeaningfulNamingPractice\obj\Debug\net10.0\ref\Prompt05MeaningfulNamingPractice.dll

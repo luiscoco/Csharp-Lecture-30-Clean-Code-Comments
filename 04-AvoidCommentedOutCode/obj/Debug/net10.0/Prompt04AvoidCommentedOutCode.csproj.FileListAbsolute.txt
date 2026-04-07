@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\bin\Debug\net10.0\Prompt04AvoidCommentedOutCode.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\bin\Debug\net10.0\Prompt04AvoidCommentedOutCode.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\bin\Debug\net10.0\Prompt04AvoidCommentedOutCode.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\bin\Debug\net10.0\Prompt04AvoidCommentedOutCode.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\bin\Debug\net10.0\Prompt04AvoidCommentedOutCode.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\refint\Prompt04AvoidCommentedOutCode.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\Prompt04AvoidCommentedOutCode.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\04-AvoidCommentedOutCode\obj\Debug\net10.0\ref\Prompt04AvoidCommentedOutCode.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\bin\Debug\net10.0\Prompt12RefactoringChallenge.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\bin\Debug\net10.0\Prompt12RefactoringChallenge.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\bin\Debug\net10.0\Prompt12RefactoringChallenge.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\bin\Debug\net10.0\Prompt12RefactoringChallenge.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\bin\Debug\net10.0\Prompt12RefactoringChallenge.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\refint\Prompt12RefactoringChallenge.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\Prompt12RefactoringChallenge.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\12-RefactoringChallenge\obj\Debug\net10.0\ref\Prompt12RefactoringChallenge.dll

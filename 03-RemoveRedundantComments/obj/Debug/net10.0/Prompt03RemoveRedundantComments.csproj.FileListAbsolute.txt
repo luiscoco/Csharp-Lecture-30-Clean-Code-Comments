@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\bin\Debug\net10.0\Prompt03RemoveRedundantComments.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\bin\Debug\net10.0\Prompt03RemoveRedundantComments.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\bin\Debug\net10.0\Prompt03RemoveRedundantComments.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\bin\Debug\net10.0\Prompt03RemoveRedundantComments.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\bin\Debug\net10.0\Prompt03RemoveRedundantComments.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\refint\Prompt03RemoveRedundantComments.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\Prompt03RemoveRedundantComments.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\03-RemoveRedundantComments\obj\Debug\net10.0\ref\Prompt03RemoveRedundantComments.dll

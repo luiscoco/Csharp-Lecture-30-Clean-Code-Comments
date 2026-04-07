@@ -1,0 +1,47 @@
+<Solution>
+  <Folder Name="/01-BadVsCleanCodeNaming/">
+    <Project Path="01-BadVsCleanCodeNaming/Prompt01BadVsCleanCodeNaming.csproj" />
+  </Folder>
+  <Folder Name="/02-CommentsWhyVsWhat/">
+    <Project Path="02-CommentsWhyVsWhat/Prompt02CommentsWhyVsWhat.csproj" />
+  </Folder>
+  <Folder Name="/03-RemoveRedundantComments/">
+    <Project Path="03-RemoveRedundantComments/Prompt03RemoveRedundantComments.csproj" />
+  </Folder>
+  <Folder Name="/04-AvoidCommentedOutCode/">
+    <Project Path="04-AvoidCommentedOutCode/Prompt04AvoidCommentedOutCode.csproj" />
+  </Folder>
+  <Folder Name="/05-MeaningfulNamingPractice/">
+    <Project Path="05-MeaningfulNamingPractice/Prompt05MeaningfulNamingPractice.csproj" />
+  </Folder>
+  <Folder Name="/06-SmallFunctionsRule/">
+    <Project Path="06-SmallFunctionsRule/Prompt06SmallFunctionsRule.csproj" />
+  </Folder>
+  <Folder Name="/07-DRYPrinciple/">
+    <Project Path="07-DRYPrinciple/Prompt07DRYPrinciple.csproj" />
+  </Folder>
+  <Folder Name="/08-MagicNumbers/">
+    <Project Path="08-MagicNumbers/Prompt08MagicNumbers.csproj" />
+  </Folder>
+  <Folder Name="/09-FormattingAndReadability/">
+    <Project Path="09-FormattingAndReadability/Prompt09FormattingAndReadability.csproj" />
+  </Folder>
+  <Folder Name="/10-CleanConditionalLogic/">
+    <Project Path="10-CleanConditionalLogic/Prompt10CleanConditionalLogic.csproj" />
+  </Folder>
+  <Folder Name="/11-CleanCodeMindset/">
+    <Project Path="11-CleanCodeMindset/Prompt11CleanCodeMindset.csproj" />
+  </Folder>
+  <Folder Name="/12-RefactoringChallenge/">
+    <Project Path="12-RefactoringChallenge/Prompt12RefactoringChallenge.csproj" />
+  </Folder>
+  <Folder Name="/13-CodeReviewExercise/">
+    <Project Path="13-CodeReviewExercise/Prompt13CodeReviewExercise.csproj" />
+  </Folder>
+  <Folder Name="/14-RealWorldScenario/">
+    <Project Path="14-RealWorldScenario/Prompt14RealWorldScenario.csproj" />
+  </Folder>
+  <Folder Name="/15-FinalCleanCodeProject/">
+    <Project Path="15-FinalCleanCodeProject/Prompt15FinalCleanCodeProject.csproj" />
+  </Folder>
+</Solution>

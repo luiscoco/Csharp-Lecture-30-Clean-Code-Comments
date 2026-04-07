@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\bin\Debug\net10.0\Prompt10CleanConditionalLogic.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\bin\Debug\net10.0\Prompt10CleanConditionalLogic.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\bin\Debug\net10.0\Prompt10CleanConditionalLogic.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\bin\Debug\net10.0\Prompt10CleanConditionalLogic.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\bin\Debug\net10.0\Prompt10CleanConditionalLogic.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\refint\Prompt10CleanConditionalLogic.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\Prompt10CleanConditionalLogic.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\10-CleanConditionalLogic\obj\Debug\net10.0\ref\Prompt10CleanConditionalLogic.dll

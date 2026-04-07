@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\bin\Debug\net10.0\Prompt15FinalCleanCodeProject.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\bin\Debug\net10.0\Prompt15FinalCleanCodeProject.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\bin\Debug\net10.0\Prompt15FinalCleanCodeProject.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\bin\Debug\net10.0\Prompt15FinalCleanCodeProject.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\bin\Debug\net10.0\Prompt15FinalCleanCodeProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\refint\Prompt15FinalCleanCodeProject.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\Prompt15FinalCleanCodeProject.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\15-FinalCleanCodeProject\obj\Debug\net10.0\ref\Prompt15FinalCleanCodeProject.dll

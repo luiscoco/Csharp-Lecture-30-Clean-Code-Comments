@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\bin\Debug\net10.0\Prompt11CleanCodeMindset.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\bin\Debug\net10.0\Prompt11CleanCodeMindset.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\bin\Debug\net10.0\Prompt11CleanCodeMindset.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\bin\Debug\net10.0\Prompt11CleanCodeMindset.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\bin\Debug\net10.0\Prompt11CleanCodeMindset.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\refint\Prompt11CleanCodeMindset.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\Prompt11CleanCodeMindset.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\11-CleanCodeMindset\obj\Debug\net10.0\ref\Prompt11CleanCodeMindset.dll

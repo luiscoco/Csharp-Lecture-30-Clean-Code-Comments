@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\bin\Debug\net10.0\Prompt13CodeReviewExercise.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\bin\Debug\net10.0\Prompt13CodeReviewExercise.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\bin\Debug\net10.0\Prompt13CodeReviewExercise.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\bin\Debug\net10.0\Prompt13CodeReviewExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\bin\Debug\net10.0\Prompt13CodeReviewExercise.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\refint\Prompt13CodeReviewExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\Prompt13CodeReviewExercise.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\13-CodeReviewExercise\obj\Debug\net10.0\ref\Prompt13CodeReviewExercise.dll

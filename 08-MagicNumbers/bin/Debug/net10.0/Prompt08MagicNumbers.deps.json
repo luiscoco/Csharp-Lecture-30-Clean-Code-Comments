@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt08MagicNumbers/1.0.0": {
+        "runtime": {
+          "Prompt08MagicNumbers.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt08MagicNumbers/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

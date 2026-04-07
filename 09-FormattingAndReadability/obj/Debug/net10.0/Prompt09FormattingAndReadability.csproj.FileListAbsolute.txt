@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\bin\Debug\net10.0\Prompt09FormattingAndReadability.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\bin\Debug\net10.0\Prompt09FormattingAndReadability.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\bin\Debug\net10.0\Prompt09FormattingAndReadability.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\bin\Debug\net10.0\Prompt09FormattingAndReadability.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\bin\Debug\net10.0\Prompt09FormattingAndReadability.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\refint\Prompt09FormattingAndReadability.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\Prompt09FormattingAndReadability.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\09-FormattingAndReadability\obj\Debug\net10.0\ref\Prompt09FormattingAndReadability.dll

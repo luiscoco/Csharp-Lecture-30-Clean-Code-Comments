@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\bin\Debug\net10.0\Prompt06SmallFunctionsRule.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\bin\Debug\net10.0\Prompt06SmallFunctionsRule.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\bin\Debug\net10.0\Prompt06SmallFunctionsRule.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\bin\Debug\net10.0\Prompt06SmallFunctionsRule.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\bin\Debug\net10.0\Prompt06SmallFunctionsRule.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\refint\Prompt06SmallFunctionsRule.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\Prompt06SmallFunctionsRule.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\06-SmallFunctionsRule\obj\Debug\net10.0\ref\Prompt06SmallFunctionsRule.dll

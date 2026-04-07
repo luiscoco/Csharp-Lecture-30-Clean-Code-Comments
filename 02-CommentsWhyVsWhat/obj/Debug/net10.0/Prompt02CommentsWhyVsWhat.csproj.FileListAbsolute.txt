@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\bin\Debug\net10.0\Prompt02CommentsWhyVsWhat.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\bin\Debug\net10.0\Prompt02CommentsWhyVsWhat.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\bin\Debug\net10.0\Prompt02CommentsWhyVsWhat.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\bin\Debug\net10.0\Prompt02CommentsWhyVsWhat.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\bin\Debug\net10.0\Prompt02CommentsWhyVsWhat.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\refint\Prompt02CommentsWhyVsWhat.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\Prompt02CommentsWhyVsWhat.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\02-CommentsWhyVsWhat\obj\Debug\net10.0\ref\Prompt02CommentsWhyVsWhat.dll

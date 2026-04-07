@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\bin\Debug\net10.0\Prompt14RealWorldScenario.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\bin\Debug\net10.0\Prompt14RealWorldScenario.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\bin\Debug\net10.0\Prompt14RealWorldScenario.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\bin\Debug\net10.0\Prompt14RealWorldScenario.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\bin\Debug\net10.0\Prompt14RealWorldScenario.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\refint\Prompt14RealWorldScenario.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\Prompt14RealWorldScenario.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\14-RealWorldScenario\obj\Debug\net10.0\ref\Prompt14RealWorldScenario.dll

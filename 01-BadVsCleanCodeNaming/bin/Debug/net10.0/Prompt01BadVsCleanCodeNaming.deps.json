@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt01BadVsCleanCodeNaming/1.0.0": {
+        "runtime": {
+          "Prompt01BadVsCleanCodeNaming.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt01BadVsCleanCodeNaming/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

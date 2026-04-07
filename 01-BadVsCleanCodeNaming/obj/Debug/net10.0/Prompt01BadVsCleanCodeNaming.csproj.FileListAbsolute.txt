@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\bin\Debug\net10.0\Prompt01BadVsCleanCodeNaming.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\bin\Debug\net10.0\Prompt01BadVsCleanCodeNaming.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\bin\Debug\net10.0\Prompt01BadVsCleanCodeNaming.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\bin\Debug\net10.0\Prompt01BadVsCleanCodeNaming.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\bin\Debug\net10.0\Prompt01BadVsCleanCodeNaming.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\refint\Prompt01BadVsCleanCodeNaming.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\Prompt01BadVsCleanCodeNaming.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\01-BadVsCleanCodeNaming\obj\Debug\net10.0\ref\Prompt01BadVsCleanCodeNaming.dll

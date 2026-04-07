@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt15FinalCleanCodeProject/1.0.0": {
+        "runtime": {
+          "Prompt15FinalCleanCodeProject.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt15FinalCleanCodeProject/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

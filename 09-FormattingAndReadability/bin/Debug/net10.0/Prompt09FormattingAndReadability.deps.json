@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt09FormattingAndReadability/1.0.0": {
+        "runtime": {
+          "Prompt09FormattingAndReadability.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt09FormattingAndReadability/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

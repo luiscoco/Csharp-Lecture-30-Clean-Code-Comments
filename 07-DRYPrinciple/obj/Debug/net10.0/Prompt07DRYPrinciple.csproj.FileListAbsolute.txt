@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\bin\Debug\net10.0\Prompt07DRYPrinciple.exe
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\bin\Debug\net10.0\Prompt07DRYPrinciple.deps.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\bin\Debug\net10.0\Prompt07DRYPrinciple.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\bin\Debug\net10.0\Prompt07DRYPrinciple.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\bin\Debug\net10.0\Prompt07DRYPrinciple.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\refint\Prompt07DRYPrinciple.dll
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.pdb
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\Prompt07DRYPrinciple.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 30 Clean Code & Comments\07-DRYPrinciple\obj\Debug\net10.0\ref\Prompt07DRYPrinciple.dll
